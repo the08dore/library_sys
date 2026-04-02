@@ -1,0 +1,353 @@
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: sans-serif;
+    font-size: 15px;
+    color: #111;
+    background: #fff;
+    line-height: 1.5;
+}
+
+/* ===== HEADER ===== */
+header {
+    background: #111;
+    color: #fff;
+    padding: 1rem 2rem;
+}
+
+header h1 {
+    font-size: 1.3rem;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+/* ===== LAYOUT ===== */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 1.5rem 1.5rem;
+}
+
+section {
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 1.2rem 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+section h2 {
+    font-size: 1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 1rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid #ddd;
+}
+
+/* ===== STATS BAR ===== */
+.stats-bar {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.stat {
+    flex: 1;
+    min-width: 120px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 0.8rem 1rem;
+    text-align: center;
+}
+
+.stat-num {
+    display: block;
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.stat-label {
+    display: block;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: #666;
+    margin-top: 2px;
+}
+
+/* ===== FORM ===== */
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.8rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.form-group.full {
+    grid-column: 1 / -1;
+}
+
+.form-group label {
+    font-size: 0.78rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #555;
+}
+
+.form-group input,
+.form-group select {
+    padding: 0.5rem 0.7rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: sans-serif;
+    font-size: 0.9rem;
+    background: #fff;
+    color: #111;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: 2px solid #111;
+    outline-offset: 1px;
+}
+
+/* ===== BUTTONS ===== */
+.btn {
+    display: inline-block;
+    padding: 0.45rem 1rem;
+    background: #111;
+    color: #fff;
+    border: 1px solid #111;
+    border-radius: 4px;
+    font-family: sans-serif;
+    font-size: 0.88rem;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+}
+
+.btn:hover {
+    background: #333;
+    border-color: #333;
+}
+
+.btn-sm {
+    padding: 0.25rem 0.6rem;
+    font-size: 0.78rem;
+}
+
+.btn-danger {
+    background: #fff;
+    color: #c00;
+    border-color: #c00;
+}
+
+.btn-danger:hover {
+    background: #c00;
+    color: #fff;
+}
+
+.btn-outline {
+    background: #fff;
+    color: #111;
+    border: 1px solid #111;
+}
+
+.btn-outline:hover {
+    background: #f0f0f0;
+}
+
+/* ===== TABS ===== */
+.tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-bottom: 1rem;
+}
+
+.tab {
+    padding: 0.3rem 0.9rem;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    background: #fff;
+    font-family: sans-serif;
+    font-size: 0.82rem;
+    cursor: pointer;
+    color: #444;
+}
+
+.tab.active,
+.tab:hover {
+    background: #111;
+    border-color: #111;
+    color: #fff;
+}
+
+.tab-panel {
+    display: none;
+}
+
+.tab-panel.active {
+    display: block;
+}
+
+/* ===== TABLE ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+}
+
+th {
+    background: #f5f5f5;
+    text-align: left;
+    padding: 0.55rem 0.8rem;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: #555;
+    border-bottom: 1px solid #ddd;
+}
+
+td {
+    padding: 0.6rem 0.8rem;
+    border-bottom: 1px solid #eee;
+    vertical-align: middle;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+tr:hover td {
+    background: #fafafa;
+}
+
+.actions {
+    display: flex;
+    gap: 0.4rem;
+}
+
+/* ===== BADGES ===== */
+.badge {
+    display: inline-block;
+    padding: 0.15rem 0.5rem;
+    border-radius: 3px;
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+
+.badge-in {
+    background: #e8f5e9;
+    color: #2e7d32;
+    border: 1px solid #a5d6a7;
+}
+
+.badge-partial {
+    background: #fff8e1;
+    color: #f57f17;
+    border: 1px solid #ffe082;
+}
+
+.badge-out {
+    background: #fce4ec;
+    color: #b71c1c;
+    border: 1px solid #f48fb1;
+}
+
+/* ===== MISC ===== */
+.empty {
+    color: #888;
+    font-size: 0.88rem;
+    padding: 0.5rem 0;
+}
+
+@media (max-width: 600px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stats-bar {
+        flex-direction: column;
+    }
+}
+
+
+/* ===== ERROR BANNER ===== */
+.error-banner {
+    background: #fff3f3;
+    border: 1px solid #f5c6c6;
+    color: #900;
+    border-radius: 5px;
+    padding: 0.7rem 1rem;
+    margin-bottom: 1.2rem;
+    font-size: 0.9rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.error-close {
+    color: #900;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 0 0.3rem;
+}
+
+.error-close:hover {
+    color: #600;
+}
+
+/* ===== FLASH ALERTS ===== */
+.alert {
+    padding: 0.75rem 1rem;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+    font-weight: bold;
+    border: 1px solid;
+}
+
+.alert-error {
+    background: #fce4ec;
+    color: #b71c1c;
+    border-color: #f48fb1;
+}
+
+.alert-success {
+    background: #e8f5e9;
+    color: #2e7d32;
+    border-color: #a5d6a7;
+}
+
+/* ===== BORROW COUNT BADGE ===== */
+.borrow-count {
+    display: inline-block;
+    margin-left: 0.4rem;
+    padding: 0.1rem 0.45rem;
+    border-radius: 3px;
+    font-size: 0.72rem;
+    font-weight: bold;
+    background: #e8f5e9;
+    color: #2e7d32;
+    border: 1px solid #a5d6a7;
+    vertical-align: middle;
+}
+
+.borrow-count.count-full {
+    background: #fce4ec;
+    color: #b71c1c;
+    border-color: #f48fb1;
+}
